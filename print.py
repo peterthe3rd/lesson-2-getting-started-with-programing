@@ -1,0 +1,6 @@
+print("welcome to codingal")
+name=input("enter your name")
+print("are you ready to unleash power of coding within you",name,"?")
+age=input("whats your age?")
+print("ok",name,"\nyou are",age,"years old",end="%$%%$%")
+print("your now going to enter the profesional programing world")
